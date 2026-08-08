@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Dynamic Programming
 |  |
@@ -23,4 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0172-factorial-trailing-zeroes) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
