@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 ## Greedy
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0172-factorial-trailing-zeroes) |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
 ## Stack
 |  |
 | ------- |
@@ -56,4 +58,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
+## Minimax
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
+## Game Theory
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
+## Nim Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
+## Sprague–Grundy Theorem
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->
