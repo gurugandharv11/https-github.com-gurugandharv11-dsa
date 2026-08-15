@@ -105,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
