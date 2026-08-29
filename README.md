@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 ## Graph Theory
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sliding Window
 |  |
