@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Database
