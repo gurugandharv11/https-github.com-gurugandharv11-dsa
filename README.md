@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0172-factorial-trailing-zeroes) |
+| [0836-rectangle-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0836-rectangle-overlap) |
 | [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
 | [3870-count-commas-in-range](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3871-count-commas-in-range-ii) |
@@ -173,4 +174,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
