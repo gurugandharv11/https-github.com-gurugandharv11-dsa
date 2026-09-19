@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0172-factorial-trailing-zeroes) |
 | [0836-rectangle-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0836-rectangle-overlap) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3870-count-commas-in-range](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3870-count-commas-in-range) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0836-rectangle-overlap) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Combinatorics
 |  |
 | ------- |
