@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0115-distinct-subsequences) |
 | [0940-distinct-subsequences-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0940-distinct-subsequences-ii) |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Union-Find
 |  |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -148,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -217,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3525-find-x-value-of-array-ii) |
+## Backtracking
+|  |
+| ------- |
+| [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 <!---LeetCode Topics End-->
