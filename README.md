@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0115-distinct-subsequences) |
+| [0678-valid-parenthesis-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0940-distinct-subsequences-ii) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0115-distinct-subsequences) |
+| [0678-valid-parenthesis-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0678-valid-parenthesis-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0678-valid-parenthesis-string) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0678-valid-parenthesis-string) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -75,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0678-valid-parenthesis-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Depth-First Search
