@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3498-reverse-degree-of-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3498-reverse-degree-of-a-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Dynamic Programming
 |  |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3875-construct-uniform-parity-array-i](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Counting
 |  |
@@ -305,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3525-find-x-value-of-array-ii) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Backtracking
 |  |
 | ------- |
@@ -319,4 +324,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Tree
+|  |
+| ------- |
+| [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 <!---LeetCode Topics End-->
