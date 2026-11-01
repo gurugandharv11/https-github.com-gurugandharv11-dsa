@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0172-factorial-trailing-zeroes) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1510-stone-game-iv) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
