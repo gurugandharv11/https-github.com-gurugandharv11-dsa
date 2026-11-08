@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -267,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -289,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
