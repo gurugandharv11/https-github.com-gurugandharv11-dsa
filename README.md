@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0940-distinct-subsequences-ii) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0785-is-graph-bipartite) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2076-process-restricted-friend-requests) |
@@ -196,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0994-rotting-oranges) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1352-product-of-the-last-k-numbers) |
@@ -251,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -274,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/2333-minimum-sum-of-squared-difference) |
