@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3498-reverse-degree-of-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3360-stone-removal-game](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gurugandharv11/https-github.com-gurugandharv11-dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
